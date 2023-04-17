@@ -6,6 +6,8 @@ A BRS is a collection of all the specifications the project may need. This may i
 The purpose of making an MA is to understand a certain solution to a part of the project, assess the resources that may be needed for completing the project, along with the estimated life cycle of such possible solutions.
 <br>**Business analysis** is the identification, characterization, and assessment of an operational problem or opportunity within an enterprise.
 <br> The MA does not describe hardware or software requirements, rather functions or operations the product must perform, regardless of means. These specifications may include mathematical analysis, modeling, simulation, visualization, and other analytical tools to describe the end goal.
+<br>
+https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 ## 29148-2018 6.2 Business or mission analysis process
 cannot find source...
@@ -24,13 +26,11 @@ Responsibilities:
 * Understand the project history 
 * Understand the existing systems and business processes.
 
-
 ### Step 2 (Discover the Primary Business Objectives):
 Responsibilities: 
 * Discovering expectations from your primary stakeholders
 * Reconciling conflicting expectations
 * Ensuring the business objectives are clear and actionable
-
 
 ### Step 3 (Define Scope):
 Responsibilities:
@@ -38,8 +38,7 @@ Responsibilities:
   solution
 * Drafting a scope statement and reviewing it with your key business and technology stakeholders until they are prepared to sign-off or buy-in to the 
   document
-* Confirming the business case to ensure that it still makes sense for your organization to invest in the project.
-<br> 
+* Confirming the business case to ensure that it still makes sense for your organization to invest in the project. 
 
 ### Step 4 (Formulate your Business Analysis Plan):
 Responsibilities:
@@ -84,14 +83,82 @@ Responsibilities:
 * Communicating the results to the project sponsor, and if appropriate, to the project team and all members of the organization
 * Suggesting follow-up projects and initiatives to fully realize the intended business objectives of the project or to solve new problems that are 
   discovered while evaluating the impact of this project
+<br>
+https://www.bridging-the-gap.com/business-analysis-process/
 
 ## Research / Information Literacy
-notes...
+To research, 
+1. You need to know what your topic is. It can tell you what type of resources to go for.
+2. Find sources. You can use Encyclopedias, Magazines, Scholarly Journals, and Primary Docs. You can search for these through the Library, Google 
+   Scholar, academic databases, etc.
+3. Compare the validility and usefulness of each resource before settling on which ones to use for your research.
+4. Use resources in research. Use discretion in portion of need in your project. Put you own input an do an analysis of the resources and not jut 
+   reiterate it. 
+5. Go over research to make sure it is cohesive.
+<br>
+https://sites.google.com/site/profvanselow/success/research
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
-notes...
+**A business analyst helps with communication between**
+* **Project Sponsor:** business requirements
+* **Project Manager:** size and complexity information, requirements status
+* **Development:** functional and nonfunctional requirements
+* **Testing:** functional and nonfunctional requirements
+* **User Representatives:** user requirements
+* **Other Stakeholders:** expectations and constraints
+
+**Tasks:**
+* Define business requirements
+* Plan the requirements approach
+* Identify project stakeholders and user classes
+* Elicit requirements
+* Analyze requirements
+* Document requirements
+* Communicate requirements
+* Lead requirements validation
+* Facilitate Requirements
+
+Essential Skills:
+* Listening skills
+* Interviewing and questioning skills
+* Thinking on your feet
+* Analytical skills
+* Systems thinking skills
+* Learning skills
+* Facilitation skills
+* Leadership skills
+* Observational skills
+* Communication skills
+* Organization skills
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
-notes...
+A BA must have many things in mind when making requirements for a business
+* Background
+* Business opportunity
+* Business objectives
+* Success metrics (how the stakeholder defines as the product performing successfully)
+* Vision statement (summary of long-term purpose of the product) using terms: 
+  * **For** (target customer)
+  * **Who** (statement of the need or opportunity)
+  * **The** (product name)
+  * **Is**(product category)
+  * **That** (major capabilities, key benefits, compelling reason to buy or use)
+  * **Unlike** (primary competitive alternative, current system, current business process)
+  * **Other product** (statement of primary differentiation and advantages of new product)
+* Business risks
+* Business assumptions and dependedcies
+
+**Scope and Limitations**
+* Major features
+* Scope of initial release
+* Scope of subsequent releases
+* Limitations and exclusions
+
+**Business content**
+* Stakeholder profiles (if you know the stakeholder, you can save resources and time making the right thing)
+* Project priorities
+* Deployment considerations
 
 # My Business Analysis
+1. e
+  1.1 b
